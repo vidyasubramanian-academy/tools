@@ -366,6 +366,11 @@ html.light .leg.active{ background:rgba(107,78,16,0.14); }
   letter-spacing:0.12em;transition:color 0.4s;
 }
 
+.attribution .cr{display:inline-block}
+@media (max-width:760px){ .attribution{padding-left:16px;padding-right:16px;letter-spacing:.02em;font-size:.74rem}
+  .attribution .vsa-notice{letter-spacing:.04em;font-size:.7rem}
+  .attribution .cr{display:block;margin:2px 0} .attribution .cr-sep{display:none} }
+
 /* ── SEARCH BAR ── */
 .search-wrap{
   display:flex;flex-direction:column;align-items:center;
@@ -679,7 +684,7 @@ html.light .leg.active{ background:rgba(107,78,16,0.14); }
 </div>
 <footer id="footer"></footer>
 
-<div class="attribution">Design and development by Lakshmi Ganesan, PhD &nbsp;·&nbsp; Rāgas sung by Vidya Subramanian<div class="vsa-notice">© 2026 Vidya Subramanian Academy &nbsp;·&nbsp; All rights reserved &nbsp;·&nbsp; <a href="https://www.vidyasubramanian.com" target="_blank" rel="noopener">www.vidyasubramanian.com</a></div></div>
+<div class="attribution"><span class="cr">Rāgas recorded and rendered by Kalaimamani Smt. Vidya Subramanian</span><span class="cr-sep"> &nbsp;·&nbsp; </span><span class="cr">Design and development by Lakshmi Ganesan, PhD</span><div class="vsa-notice"><span class="cr">© 2026 Vidya Subramanian Academy &nbsp;·&nbsp; All rights reserved</span><span class="cr-sep"> &nbsp;·&nbsp; </span><a href="https://www.vidyasubramanian.com" target="_blank" rel="noopener">www.vidyasubramanian.com</a></div></div>
 
 <script>
 // ── THEME TOGGLE
